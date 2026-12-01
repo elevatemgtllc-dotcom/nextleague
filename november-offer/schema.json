@@ -28,8 +28,8 @@
       "@type": "WebPage",
       "@id": "https://www.nextleagueprogram.com/eb1a2027#webpage",
       "url": "https://www.nextleagueprogram.com/eb1a2027",
-      "name": "EB-1A November Offer: $14,500 + 8 Months | Next League Program",
-      "description": "Become EB-1A ready in months, not years. November only: $14,500 tuition plus 8 months of coaching. Enroll and onboard by Nov 30.",
+      "name": "EB-1A Offer Extended to Dec 31: $14,500 + 8 Months | Next League Program",
+      "description": "Become EB-1A ready in months, not years. Incentive extended through December 31st: $14,500 tuition plus 8 months of coaching. Apply, enroll and onboard by Dec 31.",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://www.nextleagueprogram.com/#website",
@@ -58,7 +58,7 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "EB-1A November 2026 Offer",
+            "name": "EB-1A Offer Extended Through December 31st",
             "item": "https://www.nextleagueprogram.com/eb1a2027"
           }
         ]
@@ -98,15 +98,15 @@
       },
       "offers": {
         "@type": "Offer",
-        "name": "November 2026 Enrollment Offer",
+        "name": "Enrollment Offer Extended Through December 31, 2026",
         "category": "Paid",
         "price": "14500",
         "priceCurrency": "USD",
         "availability": "https://schema.org/LimitedAvailability",
         "validFrom": "2026-11-01",
-        "priceValidUntil": "2026-11-30",
+        "priceValidUntil": "2026-12-31",
         "url": "https://www.nextleagueprogram.com/eb1a2027",
-        "description": "$14,500 tuition plus 8 months of program access instead of 6. Qualify on a discovery call, then enroll and onboard by November 30, 2026. Referral code: EB-1A 2027.",
+        "description": "$14,500 tuition plus 8 months of program access instead of 6. Qualify on a discovery call, then apply, enroll and onboard by December 31, 2026. Referral code: EB-1A 2027.",
         "seller": {
           "@id": "https://www.nextleagueprogram.com/#organization"
         }
@@ -153,7 +153,7 @@
           "name": "How much time does the program take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "About 1 hour a day plus weekends. Month 1 is 6-12 hours a week. Months 2-6 are 12-15 hours a week at most. November 2026 enrollees get 8 months of access, so holiday travel doesn't cost you program time."
+            "text": "About 1 hour a day plus weekends. Month 1 is 6-12 hours a week. Months 2-6 are 12-15 hours a week at most. Enrollees by December 31, 2026 get 8 months of access, so holiday travel doesn't cost you program time."
           }
         },
         {
@@ -161,15 +161,15 @@
           "name": "How much does the Next League Program cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "November 2026 only: $14,500 tuition with 8 months of program access, for students who qualify on a discovery call and enroll and onboard by November 30, 2026. Regular tuition is $15,000 to $17,500 for 6 months, rising to $16,000 to $20,000 in January 2027. Attorney fees are separate, typically $8,000 to $12,000."
+            "text": "Incentive extended through December 31, 2026: $14,500 tuition with 8 months of program access, for students who qualify on a discovery call and apply, enroll and onboard by December 31, 2026. Regular tuition is $15,000 to $17,500 for 6 months, rising to $16,000 to $20,000 in January 2027. Attorney fees are separate, typically $8,000 to $12,000."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I claim the November 2026 offer?",
+          "name": "How do I claim the extended $14,500 offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Book a discovery call, qualify, then enroll and complete onboarding by November 30, 2026. Type EB-1A 2027 in the referral field when you apply so our team applies the offer."
+            "text": "Book a discovery call, qualify, then apply, enroll and complete onboarding by December 31, 2026. Type EB-1A 2027 in the referral field when you apply so our team applies the offer."
           }
         },
         {

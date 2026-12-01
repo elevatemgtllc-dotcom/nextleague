@@ -6,6 +6,7 @@
 .nlp-promo .in{position:relative;max-width:1100px;margin:0 auto;padding:13px 20px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}
 .nlp-promo .txt{color:#fff;font-weight:700;font-size:15px;line-height:1.35;text-align:center}
 .nlp-promo .txt .g{color:var(--gold-lt)}
+.nlp-promo .old{text-decoration:line-through;text-decoration-color:#E0485F;text-decoration-thickness:2px;opacity:.7;color:#fff}
 .nlp-promo .clock{color:var(--gold-lt);font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .nlp-promo .btn{display:inline-block;background:linear-gradient(180deg,var(--gold-lt),var(--gold));color:#0F1F3D!important;font-weight:800;font-size:15px;line-height:1;padding:13px 24px;border-radius:999px;white-space:nowrap;animation:nlpPromoBtn 2.6s ease-in-out infinite;transition:transform .15s}
 .nlp-promo:hover .btn{transform:translateY(-2px) scale(1.03)}
@@ -28,19 +29,19 @@
 <script>
 (function(){
   /* ===== SETTINGS: edit these lines only ===== */
-  var NLP_OFFER_MONTH = 'november';   // after Nov 30 change to 'december'
+  var NLP_OFFER_MONTH = 'december';   // 'november' or 'december' (extended)
   var NLP_STICKY = false;             // true = banner sticks to the bottom of the screen
   /* =========================================== */
   var CFG = {
     november: { month:'November', end:'Nov 30', deadline:'2026-11-30T23:59:59-08:00' },
-    december: { month:'December', end:'Dec 31', deadline:'2026-12-31T23:59:59-08:00' }
+    december: { html:'<s class="old">November</s> Offer extended: <span class="g">$14,500 + 8 months</span> &middot; ends <s class="old">Nov 30</s> <span class="g">Dec 31st</span> &middot; <span class="clock" data-clock></span>', deadline:'2026-12-31T23:59:59-08:00' }
   };
   var c = CFG[NLP_OFFER_MONTH] || CFG.november, END = new Date(c.deadline).getTime();
   var all = document.querySelectorAll('[data-nlp-promo]');
   for (var i=0;i<all.length;i++){ (function(el){
     if (el.getAttribute('data-init')) return; el.setAttribute('data-init','1');
-    el.querySelector('[data-month]').textContent = c.month;
-    el.querySelector('[data-end]').textContent = c.end;
+    if (c.html){ el.querySelector('.txt').innerHTML = c.html; }
+    else { el.querySelector('[data-month]').textContent = c.month; el.querySelector('[data-end]').textContent = c.end; }
     if (NLP_STICKY){ el.classList.add('is-sticky'); document.body.style.paddingBottom = (el.offsetHeight||64)+'px'; }
     var clock = el.querySelector('[data-clock]'), iv;
     function pad(n){return n<10?'0'+n:''+n}
