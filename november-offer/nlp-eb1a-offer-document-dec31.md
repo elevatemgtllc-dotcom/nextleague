@@ -179,6 +179,8 @@ You can hire your own attorney too. Just make sure they'll follow our evidence f
 
 An attorney spends roughly 15-20 hours on an EB-1A case and sets fees from that. You can work out their hourly rate. Don't get hung up on price.
 
+**Or file it yourself.** Hiring an attorney is your choice, not a requirement. We educate, teach and coach you to self-file: USCIS jurisprudence, our evidence frameworks and how to build and present your own petition. Several of our EB-1A Achievers self-petitioned and were approved. Self-filing can save you $8,000 to $12,000+ in attorney fees. And even if you do hire an attorney, you'll do roughly 80% of the work yourself, so you need to know how to do it either way.
+
 > *Knowledge drafts a petition. Advocacy wins it.*
 
 ## What Happens When You Get Approved
@@ -246,6 +248,7 @@ Enroll by December 31st and you pay $1,500 to $5,500 less than 2027 tuition, wit
 * D.O.N.E. Process analysis with DISK-WE metrics and the Lev and Schwartz Model
 * Evidence gap identification
 * Weekly strategy calls, 3 a week: profile assessment, EB-1A criteria and case law, and Town Hall sessions with Ranjeet, Paola and Shriya
+* Education and coaching to self-file your petition, with the option to skip $8,000 to $12,000+ in attorney fees
 * Access to our affiliated attorney network, trained in our frameworks
 * Private WhatsApp group with the entire team (24/7 access)
 * Private Facebook community (218+ members)
@@ -256,7 +259,7 @@ Enroll by December 31st and you pay $1,500 to $5,500 less than 2027 tuition, wit
 
 Optional: Next League Pro weekly sessions with Ranjeet (additional cost).
 
-Attorney fees are separate. We recommend budgeting $8,000 to $12,000, but the choice is yours.
+Attorney fees are separate and optional. If you hire one, budget $8,000 to $12,000. If you self-file with our coaching, you skip that cost.
 
 *Pricing current as of December 2026. Tuition increases in January 2027.*
 
